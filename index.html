@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="100 Solemn Promises of Loyalty, Devotion, and Love for Aqsa. A digital monument of vows.">
+  <title>For Aqsa | 100 Vows of Eternal Love</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- --- HEADER & NAVIGATION --- -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="#" class="nav-logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+        FOR AQSA
+      </a>
+      
+      <div class="progress-container">
+        <span class="progress-label">Vows Read</span>
+        <div class="progress-bar-wrapper" title="Explore promises to complete the bar">
+          <div class="progress-bar-fill" id="bar-fill"></div>
+        </div>
+        <span class="progress-count" id="progress-text">0 / 100</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- HERO SECTION --- -->
+  <section class="hero" id="home">
+    <div class="container">
+      <span class="hero-subtitle">Bridging the Distance • A Lifetime Commitment</span>
+      <h1 class="hero-title">100 Promises to Aqsa</h1>
+      <p class="hero-desc">
+        A quiet digital sanctuary of solemn vows written from the heart. Though physical distance separates us for now, these are 100 binding commitments of loyalty, devotion, care, and our future reunion—affirming that you are my only choice, now and forever.
+      </p>
+      <a href="#deck" class="hero-cta">
+        Discover Vows
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- --- INTERACTIVE DECK SECTION (RANDOM CARD) --- -->
+  <section class="deck-section" id="deck">
+    <div class="container">
+      <div class="deck-title-wrapper">
+        <h2>Unveil a Promise</h2>
+        <p>Click on the card below to reveal a vow of devotion</p>
+      </div>
+
+      <div class="card-container">
+        <!-- The Flipper Card -->
+        <div class="promise-card-flipper" id="flipper-card">
+          <div class="flipper-inner">
+            <!-- Front of the Card -->
+            <div class="card-front">
+              <div class="card-front-icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <h3>Solemn Vow</h3>
+              <p>Click to Reveal</p>
+            </div>
+            
+            <!-- Back of the Card (Revealed) -->
+            <div class="card-back">
+              <span class="card-num" id="deck-num">Promise #1</span>
+              <p class="card-text" id="deck-text">I will always be loyal to you, through every season of life.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="deck-controls">
+        <button class="deck-btn" id="prev-deck-btn" title="Previous Promise">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/>
+          </svg>
+        </button>
+        <button class="deck-btn" id="random-deck-btn" title="Random Promise">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/>
+          </svg>
+        </button>
+        <button class="deck-btn" id="next-deck-btn" title="Next Promise">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- 100 PROMISES GALLERY SECTION --- -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="filter-bar">
+        <h2 style="text-align: center;">Vow Archive</h2>
+        
+        <!-- Search -->
+        <div class="search-wrapper">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="search-icon">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input type="text" id="search-box" class="search-input" placeholder="Search vows (e.g. 'loyal', 'marry')...">
+        </div>
+
+
+      </div>
+
+      <!-- Promises Grid -->
+      <div class="promises-grid" id="promises-container">
+        <!-- Dynamically populated card structure:
+        <div class="grid-card">
+          <div class="grid-card-top">
+            <span class="grid-card-num">#01</span>
+            <svg class="read-marker" ...>
+          </div>
+          <p class="grid-card-text">...</p>
+          <div class="grid-card-bottom">
+            <span class="grid-card-cat">Category</span>
+            <button class="read-btn">Mark Read</button>
+          </div>
+        </div>
+        -->
+      </div>
+    </div>
+  </section>
+
+  <!-- --- DIGITAL VOW SEALER SECTION --- -->
+  <section class="sealer-section">
+    <div class="container">
+      <div class="sealer-crest">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+      <h2 class="sealer-title">Seal the Vows</h2>
+      <p class="sealer-desc">
+        Click to seal these commitments with eternal trust. This is my lifelong contract of devotion to you, Aqsa.
+      </p>
+      <button class="seal-btn" id="seal-vows-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+        Seal With Love
+      </button>
+    </div>
+  </section>
+
+  <!-- --- FOOTER --- -->
+  <footer>
+    <div class="container">
+      <a href="#" class="footer-logo">FOR AQSA</a>
+      <p class="footer-tagline">Devotion • Loyalty • Eternity</p>
+      <p class="footer-copy">
+        &copy; 2026. Made with love for Aqsa.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating particles container -->
+  <div id="particles-overlay" style="position: fixed; inset: 0; pointer-events: none; z-index: 40; overflow: hidden;"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
